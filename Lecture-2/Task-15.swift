@@ -8,5 +8,5 @@ import Playgrounds
         sum += h
     }
     var sashualo = sum/Double(5)
-    print("sashualo: n\(sashualo)")
+    print("sashualo: \(sashualo)")
 }
